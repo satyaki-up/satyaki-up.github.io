@@ -6,6 +6,7 @@ title:  "Compendium: Positional encodings"
 * [2026] [Positional Encodings and Group Theory](https://www.youtube.com/watch?v=k86eUj4hgdc)  
 * [2026] [Understanding Positional Embeddings in Modern LLMs](https://magazine.sebastianraschka.com/p/understanding-positional-embeddings)  
 * [2025] [Positional Embeddings in Transformer Models](https://iclr-blogposts.github.io/2025/blog/positional-embedding/)  
+* [2025] [Positional Encodings GPU-MODE](https://www.youtube.com/watch?v=QXbXdN3KIcY)  
 * [2024] [CoPE](https://arxiv.org/abs/2405.18719)  
 * [2023] [YaRN](https://arxiv.org/abs/2309.00071)  
 * [2023] [The Impact of Positional Encoding on Length Generalization](https://arxiv.org/abs/2305.19466)  

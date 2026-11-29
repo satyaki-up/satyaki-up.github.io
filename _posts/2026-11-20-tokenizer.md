@@ -4,8 +4,10 @@ title:  "Compendium: Tokenization"
 ---
 
 
+* [2026] [BytePiece](https://kexue.fm/archives/12024)  
 * [2026] [Tokenization: A Survey for Modern NLP](https://www.alphaxiv.org/pdf/2609.tokenization-survey-modern-nlp)  
 * [2026] [Tokenizer Myths and Where To Find Them](https://arxiv.org/abs/2611.04215)  
+* [2026] [Tokenisation via Convex Relaxations](https://arxiv.org/abs/2605.22821)  
 * [2024] [The Foundations of Tokenization](https://arxiv.org/abs/2407.11606)  
 * [2022] [Token Contributions](https://tokencontributions.substack.com/)  
 * [2018] [SentencePiece](https://arxiv.org/abs/1808.06226)  

@@ -9,6 +9,7 @@ title:  "Compendium: Data curation"
 * [2026] Data lectures ([1](https://www.youtube.com/watch?v=-qm0ln33G24), [2](https://www.youtube.com/watch?v=5sxHosTLPF8)) from Stanford's LLM Alchemy course  
 * [2025] [Common Corpus](https://arxiv.org/abs/2506.01732)  
 * [2025] [Common Pile v0.1](https://arxiv.org/abs/2506.05209)  
+* [2025] [FineWeb2](https://arxiv.org/abs/2506.20920)  
 * [2025] [Ultra-FineWeb](https://arxiv.org/abs/2505.05427)  
 * [2024] [Zyda](https://arxiv.org/abs/2406.01981)  
 * [2024] [FineWeb](https://huggingfacefw-blogpost-fineweb-v1.static.hf.space/index.html)  
