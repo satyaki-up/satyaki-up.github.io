@@ -3,16 +3,19 @@ layout: post
 title:  "Compendium: Data curation"
 ---
 
+
+* [2026] [Reflection Beam](https://arxiv.org/abs/2611.26358v1)  
 * [2026] [The Synthetic Data Playbook](https://huggingface.co/spaces/HuggingFaceFW/finephrase)  
 * [2026] [Beyond a Single Extractor: Re-thinking HTML-to-Text Extraction for LLM Pretraining](https://arxiv.org/abs/2602.19548)  
 * [2026] [Marin data curation](https://openathena.ai/blog/marin-data-pipeline-overview/)  
 * [2026] Data lectures ([1](https://www.youtube.com/watch?v=-qm0ln33G24), [2](https://www.youtube.com/watch?v=5sxHosTLPF8)) from Stanford's LLM Alchemy course  
+* [2025] [Olmo 3](https://arxiv.org/abs/2512.13961v2)  
 * [2025] [Common Corpus](https://arxiv.org/abs/2506.01732)  
 * [2025] [Common Pile v0.1](https://arxiv.org/abs/2506.05209)  
 * [2025] [FineWeb2](https://arxiv.org/abs/2506.20920)  
 * [2025] [Ultra-FineWeb](https://arxiv.org/abs/2505.05427)  
 * [2024] [Zyda](https://arxiv.org/abs/2406.01981)  
-* [2024] [FineWeb](https://huggingfacefw-blogpost-fineweb-v1.static.hf.space/index.html)  
+* [2024] [FineWeb](https://arxiv.org/abs/2406.17557) - [launch](https://huggingfacefw-blogpost-fineweb-v1.static.hf.space/index.html)  
 * [2024] [Nemotron-CC](https://arxiv.org/abs/2412.02595)  
 * [2024] [DataComp-LM](https://arxiv.org/abs/2406.11794)  
 * [2024] [Cosmopedia](https://huggingface.co/blog/cosmopedia)  

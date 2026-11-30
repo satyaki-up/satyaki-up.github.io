@@ -5,7 +5,7 @@ title:  "Diagnosing loss spikes"
 
 
 * [2026] [The Role of Quantization in Loss Spikes](https://arxiv.org/abs/2610.38277): Tested on 1.4B with 28x Chinchilla optimal tokens. A primary driver of these instabilities is the growth and divergence of output logits in the final LM head. Emerges after prolonged training. Replace AdamW with SGD-M on the head.  
-* [2026] [Stanford's Deep Learning Alchemy](https://deep-learning-alchemy.github.io/): Most of the course is about training stability, and how to transfer hyperparams (LR, batch size) across scale.  
+* [2026] [Stanford's Deep Learning Alchemy](https://deep-learning-alchemy.github.io/) [[playlist](https://www.youtube.com/playlist?app=desktop&list=PLXRTcAYPI4AU)]: Most of the course is about training stability, and how to transfer hyperparams (LR, batch size) across scale.  
 * [2026] [Output Embedding Centering](https://arxiv.org/abs/2601.02031): Tested on 200M. Embeddings are anisotropic. Output logit diverges near end of training. Z-loss and logit soft-capping did not work. Centering implemented either via regularization loss term or hyperparam-free way by subtracting mean embeddings after each step.  
 * [2025] [The smol training playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook#fix-and-restart-vs-fix-on-the-fly): High LR, bad data, poor init.  
 * [2025] [ZClip: Adaptive Spike Mitigation](https://arxiv.org/abs/2504.02507): Tested on 1B at high and low LRs. Tracks mean and stddev of gradnorm using EMAs.  
