@@ -28,6 +28,7 @@ title:  "Compendium: Data curation"
 * [2023] [BigScience ROOTS](https://arxiv.org/abs/2303.03915)  
 * [2023] [Awesome LLM Data Preparation](https://github.com/haolpku/Awesome-LLM-Data-Preparation)  
 * [2023] [A Pretrainer's Guide to Training Data](https://arxiv.org/abs/2305.13169)  
+* [2023] [What's In My Big Data?](https://arxiv.org/abs/2310.20707)  
 * [2021] [Gopher](https://arxiv.org/abs/2112.11446)  
 * [2020] [The Pile](https://arxiv.org/abs/2101.00027)  
 * [2019] [OpenWebText](https://openwebtext2.readthedocs.io/en/latest/)  
