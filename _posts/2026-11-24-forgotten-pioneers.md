@@ -8,7 +8,7 @@ Probably many that I missed.
 * [1994] BPE by Gage [[paper](https://dl.acm.org/doi/10.5555/177910.177914)]  
 * [1987] Dropout (dilution) by Sompolinsky [[paper](https://neurophysics.ucsd.edu/courses/physics_171/Sompolinsky_PhysicsToday.pdf)]  
 * [1969] ReLU (adaptive threshold element) by Fukushima [[paper](https://ieeexplore.ieee.org/document/4082265)]  
-* [1980] CNN (neocognitron) by Fukushima [[paper](https://link.springer.com/article/10.1007/BF00344251)]  
+* [1980] CNN (neocognitron) by Fukushima [[paper](https://link.springer.com/article/10.1007/BF00344251)] [[video](https://www.youtube.com/watch?v=oVYCjL54qoY)]  
 * [1976] Backprop by Linnainmaa [[paper](https://link.springer.com/article/10.1007/BF01931367)]  
 * [1967] Neural network by Shun'ichi Amari [[paper](https://people.idsia.ch/~juergen/amari1967.pdf)]  
 * [1966] RSI by Good [[paper](https://gwern.net/doc/ai/1966-good.pdf)]  
