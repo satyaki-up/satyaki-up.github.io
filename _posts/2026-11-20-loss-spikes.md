@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Diagnosing loss spikes"
+title:  "Diagnosing Loss Spikes"
 ---
 
 

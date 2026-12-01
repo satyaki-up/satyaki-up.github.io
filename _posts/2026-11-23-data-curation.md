@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Compendium: Data curation"
+title:  "Compendium: Data Curation"
 ---
 
 

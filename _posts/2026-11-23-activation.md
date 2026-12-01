@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Compendium: Activation functions"
+title:  "Compendium: Activation Functions"
 ---
 
 * [2024] [ReLU^2](https://arxiv.org/abs/2402.03804)  

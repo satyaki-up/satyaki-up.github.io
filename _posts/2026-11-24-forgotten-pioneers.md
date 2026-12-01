@@ -1,6 +1,6 @@
 ---
 layout: post
-title:  "Forgotten AI pioneers"
+title:  "Forgotten AI Pioneers"
 ---
 
 Probably many that I missed.
