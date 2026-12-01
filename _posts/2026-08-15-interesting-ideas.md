@@ -19,6 +19,7 @@ title:  "Interesting (practical) ideas"
 * [Discipline](https://x.com/DjokovicFan_/status/2004396224494162402?s=20) from Novak Djokovic  
 * [Discipline](https://x.com/MVP_Mindset/status/2007083575985008763) from Tiger Woods  
 * [Discipline](https://x.com/FoundersPodcast/status/1889347276557971697?s=20) from Henry Ford  
+* [Wordcels and shape rotators](https://read.roonscape.ai/p/a-song-of-shapes-and-words) from roon  
 * [Mindset of excuses](https://x.com/BenWilsonTweets/status/1999207849126240694?s=20), [persistence](https://x.com/FoundersPodcast/status/1926301382803362293?s=20), [complacency](https://x.com/FoundersPodcast/status/1890036386046345559?s=20) from Rockefeller  
 * [Deep thinking](https://x.com/SJosephBurns/status/1988905267870769392?s=20) from Jim Simons  
 * [Soldiering through](https://x.com/yasminekho/status/1986788259226386768?s=20), [Nobody Cares](https://a16z.com/nobody-cares/) from Ben Horowitz  

@@ -16,7 +16,7 @@ Different kinds of parallelisms, comms strategies etc.
 * [2020] [Automatic Cross-Replica Sharding of Weight Update in DP](https://arxiv.org/abs/2004.13336)  
 * [2019] [ZeRO](https://arxiv.org/abs/1910.02054)  
 * [2012] [Large Scale Distributed Deep Networks](https://www.cs.toronto.edu/~ranzato/publications/DistBeliefNIPS2012_withAppendix.pdf)  
-* [1986] [Distributed asynchronous deterministic and stochastic gradient optimization algorithms](https://web.mit.edu/dimitrib/www/DistAD.pdf)  
+* [1986] [Distributed asynchronous deterministic SGD](https://web.mit.edu/dimitrib/www/DistAD.pdf)  
 
 
 **Tensor/Model Parallelism**
@@ -27,7 +27,7 @@ Different kinds of parallelisms, comms strategies etc.
 * [2022] [Reducing Activation Recomputation in Large Transformer Models](https://arxiv.org/abs/2205.05198)  
 * [2021] [Efficient Large-Scale Language Model Training on GPU Clusters Using Megatron-LM](https://arxiv.org/abs/2104.04473)  
 * [2021] [Amazon SageMaker Model Parallelism](https://arxiv.org/abs/2111.05972)  
-* [2021] [Breaking the Computation and Communication Abstraction Barrier in Distributed Machine Learning Workloads](https://arxiv.org/abs/2105.05720)  
+* [2021] [Breaking the Computation and Communication Abstraction Barrier](https://arxiv.org/abs/2105.05720)  
 * [2019] [Megatron-LM: Training Multi-Billion Parameter Language Models Using Model Parallelism](https://arxiv.org/abs/1909.08053)  
 * [2014] [One weird trick for parallelizing convolutional neural networks](https://arxiv.org/abs/1404.5997)  
 * [2013] [Deep learning with COTS HPC systems](https://proceedings.mlr.press/v28/coates13.pdf)  
@@ -50,10 +50,11 @@ Different kinds of parallelisms, comms strategies etc.
 
 **Context Parallelism**
 
+* [2025] [Arctic Long Sequence Training](https://arxiv.org/abs/2506.13996)  
 * [2024] [Context Parallelism for Scalable Million-Token Inference](https://arxiv.org/abs/2411.01783)  
 * [2023] [Striped Attention: Faster Ring Attention for Causal Transformers](https://arxiv.org/abs/2311.09431)  
 * [2023] [Ring Attention with Blockwise Transformers for Near-Infinite Context](https://arxiv.org/abs/2310.01889)  
-* [2023] [DeepSpeed Ulysses: System Optimizations for Enabling Training of Extreme Long Sequence Transformer Models](https://arxiv.org/abs/2309.14509)  
+* [2023] [DeepSpeed Ulysses: Enabling Training of Extreme Long Sequence Transformer Models](https://arxiv.org/abs/2309.14509)  
 * [2021] [Sequence Parallelism: Long Sequence Training from System Perspective](https://arxiv.org/abs/2105.13120)  
 
 
