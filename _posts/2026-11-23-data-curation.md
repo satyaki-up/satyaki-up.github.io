@@ -8,6 +8,7 @@ title:  "Compendium: Data Curation"
 
 * [2025] [Essential-Web v1.0](https://arxiv.org/abs/2506.14111)  
 * [2025] [Common Corpus](https://arxiv.org/abs/2506.01732)  
+* [2025] [AICC: Parse HTML Finer, Make Models Better -- A 7.3T AI-Ready Corpus](https://arxiv.org/abs/2511.16397)  
 * [2025] [Common Pile v0.1](https://arxiv.org/abs/2506.05209)  
 * [2025] [FineWeb2](https://arxiv.org/abs/2506.20920)  
 * [2025] [Ultra-FineWeb](https://arxiv.org/abs/2505.05427)  
@@ -44,8 +45,10 @@ title:  "Compendium: Data Curation"
 * [2026] [propella-1: Multi-Property Document Annotation](https://arxiv.org/abs/2602.12414)  
 * [2026] [Marin dedup lit review](https://docs.google.com/document/d/1Xf-ZSxbfg1OBmxjTxYeMTRSHI5U935i0L_M4a-YPIb8/edit?tab=t.0)  
 * [2025] [Olmo 3](https://arxiv.org/abs/2512.13961v2)  
+* [2025] [SmolLM2: Data-Centric Training](https://arxiv.org/abs/2502.02737)  
 * [2025] [Organize the Web: Constructing Domains Enhances Pre-Training Data Curation](https://arxiv.org/abs/2502.10341)  
 * [2024] [RegMix: Data Mixture as Regression](https://arxiv.org/abs/2407.01492)  
 * [2024] [A Survey on Data Selection for Language Models](https://arxiv.org/abs/2402.16827)  
+* [2023] [DoReMi: Optimizing Data Mixtures](https://arxiv.org/abs/2305.10429)  
 * [2023] [Awesome LLM Data Preparation](https://github.com/haolpku/Awesome-LLM-Data-Preparation)  
 * [2011] [KenLM](https://kheafield.com/code/kenlm/)  

@@ -26,5 +26,6 @@ This is a collection of interesting content related to AI research that I've see
 * [Building a distributed training framework from first principles](https://www.youtube.com/watch?v=XoGvCBRnwLs)  
 * [GPU MODE](https://www.youtube.com/@GPUMODE)  
 * [The smol training playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)  
-* [ML Engineering Open Book](https://github.com/stas00/ml-engineering)    
+* [ML Engineering Open Book](https://github.com/stas00/ml-engineering)  
+* [Dive into Deep Learning](https://d2l.ai/)  
 
