@@ -91,3 +91,4 @@ Different kinds of parallelisms, comms strategies etc.
 * [2021] [How to Train Really Large Models on Many GPUs?](https://lilianweng.github.io/posts/2021-09-25-train-large/)  
 * [2017] [Bringing HPC techniques to deep learning](https://www.cse.iitd.ac.in/~rijurekha/col730_2022/baidu_allreduce_oct6.pdf)  
 * [2016] [An Introduction to Distributed Deep Learning](https://sebarnold.net/dist_blog/)  
+* [2011] [HOGWILD!: A Lock-Free Approach to Parallelizing Stochastic Gradient Descent](https://arxiv.org/abs/1106.5730)  
